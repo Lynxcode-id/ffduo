@@ -1,0 +1,4 @@
+node_modules/
+/ffduo/
+*.log
+.DS_Store
